@@ -30,7 +30,7 @@
     "prettier": "^3.7.4"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=26"
   },
   "browserslist": [
     "> 0.25%",
