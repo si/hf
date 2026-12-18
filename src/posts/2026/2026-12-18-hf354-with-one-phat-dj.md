@@ -57,7 +57,7 @@ explicit: "no"
 coverImage: "HF354_with_One_Phat_DJ.webp"
 description: "One Phat DJ recreates his House Finesse Live set with soulful, gospel-tinged house from Robin S to Danny Krivit, this #FinesseFriday."
 # enclosure: "TODO https://pinecast.com/listen/<episode id>.mp3 <bytes> audio/mpeg"
-# duration: "TODO HH:MM:SS"
+duration: "02:00:01"
 ---
 
 **One Phat DJ is back for HF354 with a recreation of the set he played at House Finesse Live last week, built from plenty of the tracks that went down on the night plus a few he didn't get to.**
