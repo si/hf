@@ -56,7 +56,7 @@ season: 26
 explicit: "no"
 coverImage: "HF354_with_One_Phat_DJ.webp"
 description: "One Phat DJ recreates his House Finesse Live set with soulful, gospel-tinged house from Robin S to Danny Krivit, this #FinesseFriday."
-# enclosure: "TODO https://pinecast.com/listen/<episode id>.mp3 <bytes> audio/mpeg"
+enclosure: "https://pinecast.com/listen/ffc7bc37-51bb-426c-a148-fdd23daad1b2.mp3 115219317 audio/mpeg"
 duration: "02:00:01"
 ---
 
