@@ -33,12 +33,10 @@ explicit: "no"
 enclosure: "https://pinecast.com/listen/fb35cca7-9cef-4668-a03b-6f92256bc2d0.mp3 59584345 audio/mpeg"
 duration: "01:02:04"
 coverImage: "HF355_with_Andi_King.webp"
-description: "Andi King's Christmas Day session takes in Teddy Pendergrass, Michael Gray and Joe Smooth, this #FinesseFriday."
+description: "Andi King's Christmas Day session takes in Teddy Pendergrass, Michael Gray and Joe Smooth this festive #FinesseFriday."
 ---
 
-Andi King brings a Christmas Day session to House Finesse for HF355, opening with Dimitri From Paris's remix of Teddy Pendergrass's "You Can't Hide From Yourself" and closing on Joe Smooth and Nick Curly's "Promised Land". #FinesseFriday
-
-<!-- TODO: add Andi's own intro/outro commentary from his WhatsApp voice notes -->
+Andi King brings a Christmas Day session to House Finesse for HF355, opening with Dimitri From Paris's remix of Teddy Pendergrass's "You Can't Hide From Yourself" and closing on Joe Smooth and Nick Curly's "Promised Land". 
 
 {% vipBanner "Hook up with Andi King and others inside our House Finesse VIP Club." %}
 
