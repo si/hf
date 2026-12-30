@@ -6,6 +6,27 @@ categories:
 author: "Taylan"
 tags:
   - "taylan"
+  - "lauren-lo-sung"
+  - "acme"
+  - "ambusher"
+  - "augie"
+  - "ron-obvious"
+  - "fumar-mata"
+  - "aerofunk"
+  - "pat-cash"
+  - "joshua"
+  - "natebytheway"
+  - "jack-hackney"
+  - "christoper-ledger"
+  - "dj-cosworth"
+  - "gary-poppins"
+  - "peace-division"
+  - "oldboy"
+  - "phil-de"
+  - "wilba"
+  - "noah-skelton"
+  - "house"
+  - "garage"
 redirectFrom: "/hf356"
 episode: 1
 season: 27
@@ -13,13 +34,32 @@ explicit: "no"
 enclosure: ""
 duration: ""
 coverImage: "HF356_with_Taylan.jpeg"
-description: "TODO: one-line description"
+description: "Taylan kicks off the new year with a skippy house-garage session, from Lauren Lo Sung and ACME to Pat Cash and Noah Skelton this #FinesseFriday."
 ---
 
-TODO: intro paragraph for Taylan's HF356 session (skippy, swung house-garage).
+Taylan kicks off 2027 with another skippy, swung house-garage session for HF356. Lauren Lo Sung's "All Fuzzy" and ACME's "Rhythm Of Life III" open the set, Pat Cash's "Sweeter Than Wine" and Joshua's Dubwise Mix of "Echo Chamber" keep the groove rolling, and Noah Skelton's "Aleph Null" sees us out. Happy New Year, and enjoy the ride this #FinesseFriday.
 
 {% vipBanner "Hook up with Taylan and others inside our House Finesse VIP Club." %}
 
 ## Track Listing
 
-1. TODO
+1. Lauren Lo Sung - All Fuzzy
+2. ACME - Rhythm Of Life III
+3. Ambusher, Augie - Fallin' Upon
+4. Ron Obvious - Imagine Yourself
+5. Fumar Mata - Slowly
+6. Aerofunk - White Heat
+7. Fumar Mata - Ard 2 Tha Core
+8. Pat Cash - Sweeter Than Wine
+9. Joshua - Echo Chamber (Joshua's Dubwise Mix)
+10. Natebytheway - Sorry Sucka
+11. Jack Hackney - Side 2 Side
+12. Ron Obvious - Basically
+13. Christoper Ledger - Need To Believe (Archive Mix)
+14. DJ Cosworth - Green Stuff
+15. Gary Poppins - What's That Sound?
+16. Peace Division - What Is This Sound
+17. Oldboy - Wheelin N' Dealin
+18. Phil (DE) - Deeper Darker
+19. Wilba - Coastal Mischief
+20. Noah Skelton - Aleph Null
