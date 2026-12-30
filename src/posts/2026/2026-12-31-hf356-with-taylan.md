@@ -34,10 +34,10 @@ explicit: "no"
 enclosure: ""
 duration: ""
 coverImage: "HF356_with_Taylan.webp"
-description: "Taylan sees out 2026 with his trademark grooves, from Lauren Lo Sung and ACME to Pat Cash and Noah Skelton this #FinesseFriday."
+description: "Taylan sees out 2026 with his trademark grooves, from Lauren Lo Sung and ACME to Pat Cash and Noah Skelton this #NYE2026."
 ---
 
-Taylan sees out 2026 with his trademark grooves before we start 2027, in another skippy, swung house-garage session for HF356. Lauren Lo Sung's "All Fuzzy" and ACME's "Rhythm Of Life III" open the set, Pat Cash's "Sweeter Than Wine" and Joshua's Dubwise Mix of "Echo Chamber" keep the groove rolling, and Noah Skelton's "Aleph Null" sees us out. Happy New Year, and enjoy the ride this #FinesseFriday.
+Taylan sees out 2026 with his trademark grooves before we start 2027, in another skippy, swung house-garage session for HF356. Lauren Lo Sung's "All Fuzzy" and ACME's "Rhythm Of Life III" open the set, Pat Cash's "Sweeter Than Wine" and Joshua's Dubwise Mix of "Echo Chamber" keep the groove rolling, and Noah Skelton's "Aleph Null" sees us out. Happy New Year, and enjoy the ride this #NYE2026.
 
 {% vipBanner "Hook up with Taylan and others inside our House Finesse VIP Club." %}
 
