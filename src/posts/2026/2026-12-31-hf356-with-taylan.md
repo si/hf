@@ -31,8 +31,8 @@ redirectFrom: "/hf356"
 episode: 53
 season: 26
 explicit: "no"
-enclosure: ""
-duration: ""
+enclosure: "https://pinecast.com/listen/7b1f3fe9-cf21-4f4c-8d42-2a1c261f06a8.mp3 90903474 audio/mpeg"
+duration: "01:34:41"
 coverImage: "HF356_with_Taylan.webp"
 description: "Taylan sees out 2026 with his trademark grooves, from Lauren Lo Sung and ACME to Pat Cash and Noah Skelton this #NYE2026."
 ---
